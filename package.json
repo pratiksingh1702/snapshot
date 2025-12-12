@@ -1,32 +1,35 @@
 {
   "name": "snapshotter",
   "displayName": "Snapshotter",
-"description": "Lightweight local history, timeline view, and snapshot-based versioning for VS Code. Create automatic file checkpoints, explore past versions visually, compare diffs, restore previous states instantly, and run safe experiment mode without touching real code — a fast, clean, Git-free time machine for your editor.",
-
-  "version": "1.2.0",
+  "description": "Lightweight local history, timeline view, and snapshot-based versioning for VS Code. Create automatic file checkpoints, explore past versions visually, compare diffs, restore previous states instantly, and run safe experiment mode without touching real code \u2014 a fast, clean, Git-free time machine for your editor.",
+  "version": "1.2.1",
   "publisher": "pratiksingh",
- "categories": ["SCM Providers", "Snippets","Extension Packs","Keymaps","Debuggers"],
-
- "keywords": [
-  "local history",
-  "file history",
-  "timeline",
-  "versioning",
-  "snapshot",
-  "undo",
-  "backup",
-  "restore",
-  "diff",
-  "compare",
-  "recover",
-  "time machine",
-  "autosave",
-  "checkpoint",
-  "version control",
-  "git alternative",
-  "code snapshots"
-],
-
+  "categories": [
+    "SCM Providers",
+    "Snippets",
+    "Extension Packs",
+    "Keymaps",
+    "Debuggers"
+  ],
+  "keywords": [
+    "local history",
+    "file history",
+    "timeline",
+    "versioning",
+    "snapshot",
+    "undo",
+    "backup",
+    "restore",
+    "diff",
+    "compare",
+    "recover",
+    "time machine",
+    "autosave",
+    "checkpoint",
+    "version control",
+    "git alternative",
+    "code snapshots"
+  ],
   "repository": {
     "type": "git",
     "url": "https://github.com/pratiksingh1702/snapshot"
@@ -169,7 +172,9 @@
   "devDependencies": {
     "@types/node": "^22.0.0",
     "@types/vscode": "^1.90.0",
-    "typescript": "^5.5.0",
-    "@vscode/vsce": "^2.30.0"
+    "@vscode/vsce": "^2.30.0",
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2",
+    "typescript": "^5.5.0"
   }
 }
